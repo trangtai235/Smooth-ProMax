@@ -1,5 +1,29 @@
 # Changes
 
+## 1.1.0 — Windows 10 preview, Home calendar and Taskbar alerts
+
+### English
+
+Smooth Pro Max 1.1.0 integrates all changes from upstream [Smooth Pro 1.2.1](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.1) and [1.2.2](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.2), including Live glass and font improvements adapted from [Smooth 0.7.1](https://github.com/fursonek/smooth/tree/v0.7.1).
+
+- **Windows 10 preview.** The x64 MSI now supports Windows 11 and Windows 10 version 1909 (build 18363) or later. Run `smooth.exe --try` to test alongside the Windows taskbar; both bars reserve their own space.
+- **Live glass and fonts.** Each display checks Live glass availability when its Taskbar opens and falls back to Wallpaper when unavailable. Falls back to Segoe UI and Segoe MDL2 Assets when newer fonts are missing, centres classic icons, resolves pinned Edge icons by AppID and omits generic “Profile D” badges.
+- **System tray and Diagnostics.** Reads the classic Explorer tray order on Windows 10, opens Action Center from the clock menu and reports the Windows version and build in Diagnostics.
+- **Home calendar and long lists.** Each week gets its own row when viewing a month. On compact displays or high scaling, scroll below the fixed header to reach every date and the full event field. Use the arrows beside the tabs to page through clipboard, tasks and notifications.
+- **Keyboard and typing.** `Tab` and `Shift+Tab` move both ways from the event field, and Home keeps the active input in view when the music player appears or disappears.
+- **Taskbar alerts.** Notifications and screenshot previews centre their text at the selected row height and keep space for the dismiss button on narrow notifications.
+
+### Tiếng Việt
+
+Smooth Pro Max 1.1.0 tích hợp toàn bộ thay đổi từ [Smooth Pro 1.2.1](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.1) và [1.2.2](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.2), bao gồm cải tiến hiệu ứng Live và icon từ [Smooth 0.7.1](https://github.com/fursonek/smooth/tree/v0.7.1).
+
+- **Hỗ trợ thử nghiệm Windows 10.** Bộ cài MSI x64 dùng chung cho Windows 11 và Windows 10 từ phiên bản 1909 (build 18363) trở lên. Chế độ `smooth.exe --try` chừa chỗ cho Taskbar gốc để chạy song song.
+- **Live glass và font.** Kiểm tra khả năng hỗ trợ Live theo từng màn hình và tự chuyển sang hình nền khi chưa khả dụng. Dùng font dự phòng Segoe UI và Segoe MDL2 Assets khi thiếu font mới, căn giữa icon cổ điển, sửa icon Edge ghim và ẩn nhãn “Profile D” chung chung.
+- **System tray và Chẩn đoán.** Đọc thứ tự tray cổ điển trên Windows 10, mở Action Center từ menu chuột phải đồng hồ và hiển thị phiên bản/build Windows trong Chẩn đoán.
+- **Lịch Home và danh sách dài.** Mỗi tuần có một hàng riêng khi mở cả tháng. Trên màn hình nhỏ hoặc DPI cao, cuộn dưới tiêu đề để thấy đủ ngày và ô thêm sự kiện. Dùng mũi tên cạnh tab để chuyển trang Khay tạm, Việc và Thông báo.
+- **Bàn phím và nhập liệu.** `Tab` và `Shift+Tab` di chuyển hai chiều quanh ô nhập sự kiện; Home giữ ô đang nhập trong tầm nhìn khi trình phát nhạc ẩn/hiện.
+- **Thông báo Taskbar.** Chữ thông báo và ảnh chụp xem trước căn giữa theo chiều cao Taskbar và chừa chỗ cho nút đóng khi thông báo hẹp.
+
 ## 1.0.0 — Smooth Pro Max
 
 ### English

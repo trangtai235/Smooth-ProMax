@@ -200,6 +200,11 @@ impl App {
             Act::Tab(t) => {
                 self.set_field(None);
                 self.st.tab = t;
+                self.st.home_page = 0;
+                self.dirty |= topic::VIEW;
+            }
+            Act::HomePage(page) => {
+                self.st.home_page = page;
                 self.dirty |= topic::VIEW;
             }
             Act::Paste(id) => self.paste(id),
@@ -302,6 +307,7 @@ impl App {
 
             Act::Day(d) => {
                 self.st.day = d;
+                self.reveal = self.panel() == Some(&What::Home);
                 self.dirty |= topic::VIEW;
             }
             Act::Month => {
@@ -309,6 +315,7 @@ impl App {
                     self.st.calendar_month ^= true;
                 } else {
                     self.st.month ^= true;
+                    self.reveal = self.st.month;
                 }
                 self.dirty |= topic::VIEW;
             }

@@ -1,14 +1,14 @@
 <p align="center"><img src="docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume"></p>
 <h1 align="center">Smooth Pro Max</h1>
-<p align="center">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
+<p align="center">A customizable desktop shell for Windows 11 and Windows 10 (preview).</p>
 
 ![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)
 
 Smooth Pro Max takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program
 written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.
 
-> **Smooth Pro Max 1.0.0** is a standalone rebranded fork based on [Smooth Pro 1.2.0](https://github.com/100dayvibecoding/smooth-pro) and [Smooth 0.7.1](https://github.com/fursonek/smooth/releases/tag/v0.7.1), bringing faster notifications, an optional GPU widget, Windows tools on Win+X and local clipboard encryption.
-> [Download the latest Windows 11 x64 MSI](https://github.com/trangtai235/Smooth-ProMax/releases/latest) · [Release notes](CHANGELOG.md)
+> **Smooth Pro Max 1.1.0** fixes overlapping dates in Home at high display scaling and centres alerts on compact Taskbars. The x64 MSI supports Windows 11 and Windows 10 version 1909 (build 18363) or newer in preview. Based on [Smooth Pro 1.2.2](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.2) and [Smooth 0.7.1](https://github.com/fursonek/smooth/releases/tag/v0.7.1).
+> [Download the latest x64 MSI](https://github.com/trangtai235/Smooth-ProMax/releases/latest) · [Release notes](CHANGELOG.md)
 
 ## Smooth Pro Max (English first)
 
@@ -21,7 +21,7 @@ Smooth Pro Max is a modification maintained by **trangtai235**, based on [Smooth
 
 ### Tiếng Việt
 
-**Smooth Pro Max 1.0.0** là bản phát triển độc lập dựa trên [Smooth Pro 1.2.0](https://github.com/100dayvibecoding/smooth-pro) và [Smooth 0.7.1](https://github.com/fursonek/smooth/releases/tag/v0.7.1). Thông báo đến nhanh hơn, **Win+X** mở công cụ Windows và **Win+V** hỗ trợ mã QR, đọc chữ trong ảnh và mã hóa lịch sử clipboard. Để theo dõi GPU, bật **Cài đặt → Widget → GPU**. [Tải MSI mới nhất cho Windows 11 x64](https://github.com/trangtai235/Smooth-ProMax/releases/latest) · [Ghi chú cập nhật](CHANGELOG.md)
+**Smooth Pro Max 1.1.0** sửa lỗi chồng ngày trong lịch Home khi tăng tỉ lệ hiển thị, thêm mũi tên chuyển trang cho danh sách dài và căn giữa thông báo trên Taskbar nhỏ. Windows 11 và **Windows 10 x64 từ phiên bản 1909 (build 18363, hỗ trợ thử nghiệm)** dùng chung bộ cài MSI. Bạn có thể dùng `winver` để xem build và chạy `smooth.exe --try` để trải nghiệm bên cạnh Taskbar gốc. Dựa trên [Smooth Pro 1.2.2](https://github.com/100dayvibecoding/smooth-pro/releases/tag/v1.2.2) và [Smooth 0.7.1](https://github.com/fursonek/smooth/releases/tag/v0.7.1). [Tải MSI x64 mới nhất](https://github.com/trangtai235/Smooth-ProMax/releases/latest) · [Ghi chú cập nhật](CHANGELOG.md)
 
 Smooth Pro Max là bản tùy biến do **trangtai235** duy trì, dựa trên [Smooth Pro của 100dayvibecoding](https://github.com/100dayvibecoding/smooth-pro) và [Smooth của fursonek](https://github.com/fursonek/smooth). Dự án giữ hướng tiếp cận native Windows của bản gốc và dùng tên ứng dụng, MSI GUID, thư mục dữ liệu và khóa ký cập nhật riêng biệt.
 
@@ -152,7 +152,7 @@ Replacing a part of the system is only acceptable if it can never leave you with
 
 ## Getting it
 
-Run the `Smooth-Pro-Max-<version>-x64.msi` installer on Windows 11 x64. It installs for the current user in
+Run `winver` to check your build. The `Smooth-Pro-Max-<version>-x64.msi` installer supports Windows 11 x64 and, from Smooth Pro Max 1.1.0, Windows 10 x64 build 18363 or newer in preview. It installs for the current user in
 `%LOCALAPPDATA%\Programs\Smooth Pro Max`. Open **Smooth Pro Max** from Start. The package is unsigned and Windows may show
 a warning on first use.
 
@@ -171,6 +171,8 @@ To try the installed program beside the Windows taskbar, run the following in Po
 ```powershell
 & "$env:LOCALAPPDATA\Programs\Smooth Pro Max\smooth.exe" --try
 ```
+
+On Windows 10, try this before starting Smooth Pro Max normally. The Taskbar uses Segoe UI and Segoe MDL2 Assets when newer fonts are missing. If Windows cannot enable Live glass on a display, Smooth Pro Max uses Wallpaper on that display. With Windows transparency turned off, it uses Solid unless you enable the wallpaper fallback in Appearance.
 
 Under *Settings → Updates*, choose **Check now** and **See what is new**. **Update now** downloads the MSI, checks its size,
 SHA-256 and detached signature and installs it. Closing the panel while it downloads defers installation. With optional background
